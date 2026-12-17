@@ -1,0 +1,69 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
+:root{--black:#101211;--lime:#c6f36b;--white:#f4f5ef;--gray:#a3aaa2}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--white);color:var(--black);font-family:Manrope,Arial,sans-serif;line-height:1.6}
+.container{width:min(1120px,calc(100% - 44px));margin:auto}
+.topbar{background:var(--black);color:white;position:sticky;top:0;z-index:10}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between}
+.brand{font-weight:800;font-size:21px;letter-spacing:-1px;color:white;text-decoration:none}
+.brand span{color:var(--lime);margin-left:5px}
+nav{display:flex;gap:34px}
+nav a{color:#d3d7d0;text-decoration:none;font-size:12px;font-weight:700}
+nav a:hover,footer a:hover{color:var(--lime)}
+.menu-btn{display:none;background:none;color:white;border:0;font-size:26px}
+.hero{background:var(--black);color:white;overflow:hidden;min-height:590px}
+.hero-inner{display:grid;grid-template-columns:1fr 1fr;align-items:center;min-height:590px}
+.hero-copy{padding:75px 0;position:relative;z-index:1}
+.tag{font-size:10px;letter-spacing:2px;font-weight:800;color:var(--lime);margin-bottom:20px}
+h1{font-size:clamp(48px,7vw,82px);line-height:1.03;letter-spacing:-5px;margin:0 0 24px}
+h1 span{color:var(--lime)}
+.hero-copy p{max-width:440px;color:#b9c0b8;font-size:14px;margin-bottom:32px}
+.main-btn{display:inline-flex;align-items:center;gap:35px;background:var(--lime);color:var(--black);padding:14px 19px;text-decoration:none;font-weight:800;font-size:12px;border-radius:3px}
+.main-btn:hover{background:white}
+.hero-art{height:430px;position:relative;display:flex;align-items:center;justify-content:center}
+.circle{width:min(390px,80vw);aspect-ratio:1;border-radius:50%;background:var(--lime);position:absolute;right:0}
+.bike-label{position:relative;z-index:1;color:var(--black);font-size:42px;font-weight:800;line-height:1;letter-spacing:-2px;transform:rotate(-9deg);text-align:center}
+.hero-number{position:absolute;right:5px;bottom:0;color:#626a60;font-size:13px;letter-spacing:3px}
+.section{padding:100px 0}
+.intro-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:90px}
+.dark-tag{color:#687d42}
+h2{font-size:clamp(34px,4.5vw,52px);line-height:1.1;letter-spacing:-2.5px;margin:0}
+.big-text{font-size:21px;font-weight:700;line-height:1.45;margin:0 0 18px}
+.intro-text p:last-child{color:#687067;font-size:14px;max-width:550px}
+.types{background:#e8ebe2}
+.section-heading{display:flex;align-items:end;justify-content:space-between;gap:30px;margin-bottom:42px}
+.section-heading .tag{color:#687d42}
+.section-heading p{color:#6d756b;font-size:13px;max-width:260px;margin:0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.bike-card{min-height:320px;padding:25px;background:white;border-radius:5px;display:flex;flex-direction:column}
+.sport{background:#d9e6cb}.touring{background:#dce2e8}.classic{background:#e9dfd2}
+.card-top{display:flex;justify-content:space-between;font-size:9px;font-weight:800;letter-spacing:1.4px}
+.bike-emoji{font-size:54px;margin:34px 0 15px}
+.bike-card h3{font-size:22px;margin:0 0 8px;letter-spacing:-.5px}
+.bike-card p{font-size:12px;color:#586056;margin:0;max-width:290px}
+.tips{background:var(--black);color:white}
+.tips-grid{display:grid;grid-template-columns:1fr 1fr;gap:100px}
+.tips h2{color:white}
+.tips-lead{color:#aeb6aa;max-width:370px;font-size:14px;margin-top:24px}
+.tip{display:flex;gap:25px;padding:20px 0;border-bottom:1px solid #343b34}
+.tip:first-child{padding-top:0}
+.tip>span{color:var(--lime);font-size:12px;font-weight:800}
+.tip h3{font-size:16px;margin:0 0 5px}
+.tip p{color:#aeb6aa;font-size:12px;margin:0}
+footer{background:#080a09;color:white;padding:25px 0}
+.footer-inner{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.footer-inner p{color:#879086;font-size:10px;margin:0}
+.footer-inner>a:last-child{color:#cbd2c7;text-decoration:none;font-size:11px}
+@media(max-width:720px){
+ .nav{height:66px}.menu-btn{display:block;cursor:pointer}
+ nav{display:none;position:absolute;top:66px;left:0;right:0;background:var(--black);padding:20px 24px 25px;flex-direction:column;gap:18px}
+ nav.open{display:flex}
+ .hero-inner{grid-template-columns:1fr;min-height:700px}
+ .hero-copy{padding:70px 0 20px}h1{letter-spacing:-3px}
+ .hero-art{height:300px}.circle{width:270px;right:8%}.bike-label{font-size:34px}
+ .section{padding:70px 0}.intro-grid,.tips-grid{grid-template-columns:1fr;gap:30px}
+ .section-heading{align-items:flex-start;flex-direction:column}
+ .cards{grid-template-columns:1fr}.bike-card{min-height:260px}
+ .tips-grid{gap:45px}.footer-inner{align-items:flex-start;flex-direction:column}
+}
